@@ -1,2 +1,1 @@
-# OIBSIP
-Oasis Infobyte Summer Internship Program -Data Analytics Projects
+# DATA ANALYSIS PROJECTS 
