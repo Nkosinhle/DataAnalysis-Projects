@@ -108,7 +108,7 @@ DataAnalytics-L1-EDARetailSales/
 │   └── retail_sales_dataset.csv
 │
 ├── notebooks/
-│   └── OIBSIP_DataAnalytics_L1_EDA_Retail_Sales.ipynb
+│   └── DataAnalytics_L1_EDA_Retail_Sales.ipynb
 │
 ├── outputs/
 │
