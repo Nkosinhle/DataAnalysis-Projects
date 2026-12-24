@@ -1,7 +1,5 @@
 EDA on Retail Sales Data
 
-Oasis Infobyte Internship — Data Analytics, Level 1 Task 1
-
 Project Overview
 
 The project focuses on a sales dataset with 1000sales transactions. The purpose of this project is to gain insight into the sales performance, customer demographics and product category through data cleaning, exploratory data analysis and visualization.
